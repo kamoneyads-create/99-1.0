@@ -1,0 +1,8 @@
+{
+  "name": "testar essa 99",
+  "description": "Uma réplica funcional da interface do motorista 99, com splash screen idêntica e assistente de rotas inteligente integrado com Gemini.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
